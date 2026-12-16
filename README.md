@@ -28,7 +28,7 @@ Pick a track from the Spotify playlist you’re playing, straight from the in-ga
 ## Quick start
 
 1. Create a Spotify app with the redirect URI `http://127.0.0.1:8765/callback`.
-2. Put this repository’s files in `%LOCALAPPDATA%\[YOUR_COMPATABILITY_LAYER]\mods\ifruit\apps\spotify_panel\`.
+2. Put this repository’s files in `[YOUR_COMPATABILITY_LAYER]\mods\ifruit\apps\spotify_panel\`.
 3. Run `python setup_config.py` in that folder and paste your Client ID.
 4. Play a playlist in Spotify, then open **Spotify Picker** from the iFruit Store.
 
