@@ -21,6 +21,7 @@ Download this repository (**Code → Download ZIP**) and copy its files into:
 %LOCALAPPDATA%\VODKA\mods\ifruit\apps\spotify_panel\
 ```
 
+Tested on VODKA.
 Use your own VODKA apps folder if it differs. `manifest.json` must sit directly inside `spotify_panel`, not in a nested folder.
 
 ## 4. Add your Client ID

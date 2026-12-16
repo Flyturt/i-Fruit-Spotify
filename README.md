@@ -15,8 +15,8 @@ Pick a track from the Spotify playlist you’re playing, straight from the in-ga
 
 ## Requirements
 
-- **Required:** [ScymicX/iFruit-Store](https://github.com/ScymicX/iFruit-Store) — the native iFruit phone apps, local Store and SDK for Grand Theft Auto VI on Windows with VODKA.
-- VODKA
+- **Required:** [ScymicX/iFruit-Store](https://github.com/ScymicX/iFruit-Store) — the native iFruit phone apps, local Store and SDK for Grand Theft Auto VI on Windows.
+- Tested on VODKA.
 - Python 3.10 or newer, available to the iFruit host
 - Spotify Premium
 - A free app in the [Spotify Developer Dashboard](https://developer.spotify.com/dashboard)
