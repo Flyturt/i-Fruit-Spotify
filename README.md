@@ -2,7 +2,7 @@
 
 Pick a track from the Spotify playlist you’re playing, straight from the in-game iFruit phone.
 
-![Version](https://img.shields.io/badge/version-4.0.0-blue) ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
+![Version](https://img.shields.io/badge/version-4.0.0-blue) ![Python](https://img.shields.io/badge/python-3.10%2B-blue) ![License](https://img.shields.io/badge/license-MIT-green)
 
 ## Features
 
@@ -15,10 +15,15 @@ Pick a track from the Spotify playlist you’re playing, straight from the in-ga
 
 ## Requirements
 
-- VODKA with the iFruit Store
+- **Required:** [ScymicX/iFruit-Store](https://github.com/ScymicX/iFruit-Store) — the native iFruit phone apps, local Store and SDK for Grand Theft Auto VI on Windows with VODKA.
+- VODKA
 - Python 3.10 or newer, available to the iFruit host
 - Spotify Premium
 - A free app in the [Spotify Developer Dashboard](https://developer.spotify.com/dashboard)
+
+## Recommended
+
+- [c4k3ss/GTA-VI-Spotify-Radio](https://github.com/c4k3ss/GTA-VI-Spotify-Radio) — use Spotify as a real GTA VI radio station through the game's audio wheel (larp mod).
 
 ## Quick start
 
@@ -64,3 +69,7 @@ Run `python main.py --self-test` before opening a pull request.
 ## Disclaimer
 
 Unofficial community project. Not affiliated with or endorsed by Spotify, Apple, Rockstar Games or Take-Two.
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
