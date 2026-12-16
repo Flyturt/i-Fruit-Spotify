@@ -9,5 +9,8 @@
 | “Spotify is not playing a playlist” | Play a playlist, not an album, Liked Songs or a single track. |
 | 403 error | Check Premium, that your account is allowed on the Spotify app, and that you have access to the playlist. |
 | 404 or no active device | Start playback in Spotify, then try again. |
-| Rate limit | Wait a minute and retry. |
-| App does not appear in the store | Confirm `manifest.json` is in the correct folder and restart the game/host. |
+| Rate limit message | Close the app, wait for the time shown, then reopen. |
+| “Layout unavailable” | Update the iFruit host. |
+| Sign in again from scratch | Close the app, delete `%LOCALAPPDATA%\iFruitSpotifyPicker\tokens.json`, reopen. |
+
+Long playlists need several requests per refresh, so button presses may respond a little slowly.
