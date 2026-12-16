@@ -3,7 +3,7 @@
   "slug": "spotify_panel",
   "name": "Spotify Picker",
   "version": "4.0.0",
-  "author": "iFruit Community",
+  "author": "Flyturt",
   "description": "Choose a track from the currently playing Spotify playlist.",
   "runtime": "python",
   "entrypoint": "main.py",

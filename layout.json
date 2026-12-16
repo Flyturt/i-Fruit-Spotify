@@ -1,15 +1,25 @@
 {
   "version": 1,
+  "rows": [
+    "heading",
+    "text",
+    "button",
+    "button",
+    "button",
+    "button",
+    "button",
+    "button"
+  ],
   "pages": [
     [
-      {"type": "label", "text": "Spotify Picker"},
-      {"type": "label", "text": "Loading…"},
-      {"type": "button", "text": "Track 1"},
-      {"type": "button", "text": "Track 2"},
-      {"type": "button", "text": "Track 3"},
-      {"type": "button", "text": "Track 4"},
-      {"type": "button", "text": "↑ Scroll up"},
-      {"type": "button", "text": "↓ Scroll down"}
+      "Spotify Picker",
+      "Loading...",
+      "Track 1",
+      "Track 2",
+      "Track 3",
+      "Track 4",
+      "Scroll up",
+      "Scroll down"
     ]
   ]
 }
