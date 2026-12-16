@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "slug": "spotify_panel",
+  "name": "Spotify Picker",
+  "version": "4.0.0",
+  "author": "iFruit Community",
+  "description": "Choose a track from the currently playing Spotify playlist.",
+  "runtime": "python",
+  "entrypoint": "main.py",
+  "autostart": false,
+  "permissions": ["network", "local_config"]
+}

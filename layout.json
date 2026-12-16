@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "pages": [
+    [
+      {"type": "label", "text": "Spotify Picker"},
+      {"type": "label", "text": "Loading…"},
+      {"type": "button", "text": "Track 1"},
+      {"type": "button", "text": "Track 2"},
+      {"type": "button", "text": "Track 3"},
+      {"type": "button", "text": "Track 4"},
+      {"type": "button", "text": "↑ Scroll up"},
+      {"type": "button", "text": "↓ Scroll down"}
+    ]
+  ]
+}
