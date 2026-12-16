@@ -23,12 +23,12 @@ Pick a track from the Spotify playlist you’re playing, straight from the in-ga
 
 ## Recommended
 
-- [c4k3ss/GTA-VI-Spotify-Radio](https://github.com/c4k3ss/GTA-VI-Spotify-Radio) — use Spotify as a real GTA VI radio station through the game's audio wheel (larp mod).
+- [c4k3ss/GTA-VI-Spotify-Radio](https://github.com/c4k3ss/GTA-VI-Spotify-Radio) — use Spotify as a real GTA VI radio station through the game's audio wheel and plays from car speakers (larp mod).
 
 ## Quick start
 
 1. Create a Spotify app with the redirect URI `http://127.0.0.1:8765/callback`.
-2. Put this repository’s files in `%LOCALAPPDATA%\VODKA\mods\ifruit\apps\spotify_panel\`.
+2. Put this repository’s files in `%LOCALAPPDATA%\[YOUR_COMPATABILITY_LAYER]\mods\ifruit\apps\spotify_panel\`.
 3. Run `python setup_config.py` in that folder and paste your Client ID.
 4. Play a playlist in Spotify, then open **Spotify Picker** from the iFruit Store.
 
